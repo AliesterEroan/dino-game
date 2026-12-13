@@ -1,5 +1,10 @@
 # Dino Game — Dino Jump
 
+<div align="center">
+  <img src="assets/icon.png" alt="dino game Icon" width="128">
+</div>
+
+
 > A Chrome-dino-style jump game in two flavors: a pygame desktop version and a Flask-served web version with a score leaderboard — hobby project, functional but minimal.
 
 Dodge procedurally spawned obstacles (cacti, birds, rocks) as the speed ramps up. Scores are tallied locally (desktop) or posted to a small REST API (web). Includes settings persistence, synthetic sound effects, day/night/sunset themes, and a committed PyInstaller build.
